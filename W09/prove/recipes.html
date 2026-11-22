@@ -25,6 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="recipes.css">
+  <script src="recipes.js" defer></script>
 </head>
 <body>
   <header>
@@ -34,31 +35,13 @@
 
   <main>
     <form class="search">
-      <input type="text" placeholder="Find a recipe" aria-label="Find a recipe">
+      <input type="text" id="search-input" placeholder="Find a recipe" aria-label="Find a recipe">
       <button type="submit"><img src="images/search.svg" alt="search"></button>
     </form>
 
     <hr>
 
-    <section class="recipe">
-      <img src="images/apple-crisp.jpg" alt="apple crisp topped with vanilla ice cream" class="recipe-image">
-      <div class="recipe-info">
-        <span class="tag">dessert</span>
-        <h2>Apple Crisp</h2>
-        <span
-          class="rating"
-          role="img"
-          aria-label="Rating: 4 out of 5 stars"
-        >
-          <span aria-hidden="true" class="icon-star">⭐</span>
-          <span aria-hidden="true" class="icon-star">⭐</span>
-          <span aria-hidden="true" class="icon-star">⭐</span>
-          <span aria-hidden="true" class="icon-star">⭐</span>
-          <span aria-hidden="true" class="icon-star-empty">☆</span>
-        </span>
-        <p class="description">This apple crisp recipe is a simple yet delicious fall dessert that's great served warm with vanilla ice cream.</p>
-      </div>
-    </section>
+    <div id="recipe-list"></div>
   </main>
 
   <footer>
