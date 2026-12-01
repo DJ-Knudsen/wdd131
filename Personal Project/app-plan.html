@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="site-plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>Zelda-Style 2D RPG Project Plan</h1>
+			<h2>DJ Knudsen</h2>
+			<h2>WDD 131.01</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>The purpose of my project is to create a fun, enjoyable game that players will enjoy. It'll be fun, exciting, and will allow people to be swept into the story of escaping a dungeon.</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>The audience is for anyone that is interested in adventure, mysteries, and dungeons.</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<p>Scenes will be objects, each with a title, story text, an image path, alt text, optnal damage, and a couple choices. These will be stored in a scenes object. There will also be a player. DOM interaction will be included as JavaScript selects scene titles, text, images, and other things. It'll update the page every time the player chooses an option. On that note, choice buttons are dynamic, and click event listeners will be there too. There will be conditional branching. Array methods such as filter(), forEac(), map() / join() and includes() will be there.</p>
+			<!-- change this -->
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as the name of your site in a nice font :) -->
+			<img src="escape-the-dungeon.jpg" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			Palette URL:
+			<a
+				href="https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c"
+				target="_blank"
+				>https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary">[#B3261E]</td>
+						<td class="secondary">[#0E0E10]</td>
+						<td class="accent1">[#1C1C1F]</td>
+						<td class="accent2">[#F2F2F2]</td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+			<p>
+				Define player object: will have hp, inventory, and a counter for roomsVisited;
+                Define scenes object: each will have id, title, text, image, and alt at least;
+                Select SOM elements: this will have stuff like the start screen, game screen, ending screen, and everything else that involves the gameplay like the images;
+                Function startGame(): will reset player hp, inventory, and roomsVisited and will start showing the game screen;
+                Function renderScene(sceneId): will have the scenes, it will add 1 to roomsVisited, and will also show the ending if the player dies or finishes the game;
+                Function applyEffects(scenes): This will add damage to the player, and will show a message of how much damage they take;
+                Function buildChoices(choices): will show available choices to the player that they will choose from, will create eventListeners for the choices;
+                Function handleChoice(choice): This wiil let players add items to their inventory;
+                Function updateStats(): This shows stats and inventory;
+                Function showEnding(result): Shows ending screen and a summary of your stats.
+			</p>
+
+			<h3>Wireframes</h3>
+			<p>
+				Create wireframes for your project page(s). One for each page and list them
+				here. 
+			</p>
+            <img src="wireframe.jpg" alt="wireframe for site" />
+
+			<h3>Landing page</h3>
+			<p>
+				[Any additional details about home that the wireframe does not make
+				clear]
+			</p>
+			<img src="#" alt="home page wireframe" />
+
+			<h3>[Page 2 if needed]</h3>
+			<p>
+				[Any additional details about page 2 that the wireframe does not make
+				clear]
+			</p>
+			<img src="#" alt="page 2 wireframe" />
+		</main>
+	</body>
+</html>
