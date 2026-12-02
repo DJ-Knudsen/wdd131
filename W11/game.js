@@ -1,3 +1,11 @@
+// Local storage example
+
+localStorage.setItem("username", "billybob");
+
+console.log(localStorage.getItem("username"));
+
+
+
 // 1. Set up game board/screen, initialize characters
 const character = {
     image: new Image(),
