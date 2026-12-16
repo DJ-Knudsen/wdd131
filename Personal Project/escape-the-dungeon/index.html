@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escape the Dungeon is a choose-your-own-adventure game. Make choices, collect items, and find your way out alive.">
+  <meta name="author" content="DJ Knudsen">
+  <title>Escape the Dungeon | Choose Your Own Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/game.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1><img class="logo" src="images/logo.webp" alt="Escape the Dungeon" width="316" height="250"></h1>
+  </header>
+  <main>
+    <section id="start-screen" class="screen start">
+      <img src="images/gate.svg" alt="A crumbling stone archway lit by a single torch" width="800" height="500">
+      <h2>How to Play</h2>
+      <p>You wake up at the bottom of a ruined keep with no memory of how you got there. Explore the dungeon, collect useful items, and find a way back to the surface before your strength runs out.</p>
+      <ul>
+        <li>Read each scene, then tap a choice to decide what to do next.</li>
+        <li>Some items unlock new paths, so keep an eye on your bag.</li>
+        <li>Traps and monsters lower your HP. Reach 0 HP and your run ends.</li>
+      </ul>
+      <button id="start-btn" class="btn-primary" type="button">Start Adventure</button>
+    </section>
+    <section id="game-screen" class="screen game" hidden>
+      <div class="stats">
+        <p id="hp" class="hp">HP: 10 / 10</p>
+        <p id="bag" class="bag">Bag: empty</p>
+        <button id="restart-btn" class="btn-small" type="button">Restart</button>
+      </div>
+      <img id="scene-image" class="scene-image" src="images/gate.svg" alt="A crumbling stone archway lit by a single torch" width="800" height="500">
+      <div class="scene">
+        <h2 id="scene-title" tabindex="-1">The Collapsed Gate</h2>
+        <p id="scene-text"></p>
+        <p id="message" class="message" aria-live="polite"></p>
+        <div id="choices" class="choices"></div>
+      </div>
+    </section>
+    <section id="ending-screen" class="screen ending" hidden>
+      <img id="ending-image" src="images/escape.svg" alt="Sunlight pouring into the mouth of a stone tunnel" width="800" height="500" loading="lazy">
+      <h2 id="ending-title" tabindex="-1">You Escaped!</h2>
+      <p id="ending-text"></p>
+      <div class="summary">
+        <h3>Run Summary</h3>
+        <p id="summary"></p>
+      </div>
+      <button id="play-again-btn" class="btn-primary" type="button">Play Again</button>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> DJ Knudsen | Escape the Dungeon</p>
+  </footer>
+</body>
+</html>

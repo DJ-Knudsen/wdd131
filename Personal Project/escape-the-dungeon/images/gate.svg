@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs><radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F0A040" stop-opacity="0.55"/><stop offset="1" stop-color="#F0A040" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="500" fill="#0E0E10"/>
+<g fill="#1C1C1F" stroke="#2C2C31" stroke-width="3">
+<rect x="0" y="0" width="160" height="70"/><rect x="160" y="0" width="160" height="70"/><rect x="480" y="0" width="160" height="70"/><rect x="640" y="0" width="160" height="70"/>
+<rect x="0" y="70" width="110" height="70"/><rect x="110" y="70" width="160" height="70"/><rect x="530" y="70" width="160" height="70"/><rect x="690" y="70" width="110" height="70"/>
+<rect x="0" y="140" width="160" height="70"/><rect x="160" y="140" width="110" height="70"/><rect x="530" y="140" width="110" height="70"/><rect x="640" y="140" width="160" height="70"/>
+<rect x="0" y="210" width="110" height="70"/><rect x="110" y="210" width="160" height="70"/><rect x="530" y="210" width="160" height="70"/><rect x="690" y="210" width="110" height="70"/>
+<rect x="0" y="280" width="160" height="70"/><rect x="160" y="280" width="110" height="70"/><rect x="530" y="280" width="110" height="70"/><rect x="640" y="280" width="160" height="70"/>
+</g>
+<path d="M270 500 L270 200 Q400 40 530 200 L530 500 Z" fill="#050506" stroke="#3A3A40" stroke-width="10"/>
+<g fill="#121215"><path d="M330 500 L345 440 L380 440 L395 500Z"/><path d="M380 500 L392 410 L420 410 L432 500Z"/><path d="M420 500 L430 380 L455 380 L465 500Z"/></g>
+<rect x="0" y="350" width="800" height="150" fill="#16161A"/>
+<g fill="#2A2A2E" stroke="#3A3A40" stroke-width="2"><path d="M40 500 L70 420 L150 400 L210 440 L240 500Z"/><path d="M560 500 L600 430 L680 415 L740 450 L770 500Z"/><path d="M200 470 L230 440 L280 450 L290 480Z"/></g>
+<circle cx="200" cy="190" r="110" fill="url(#g)"/>
+<rect x="192" y="200" width="16" height="60" fill="#5A3A22"/><rect x="186" y="196" width="28" height="10" fill="#3A3A40"/>
+<path d="M200 140 Q178 172 188 196 L212 196 Q222 172 200 140Z" fill="#F06464"/><path d="M200 158 Q190 180 194 196 L206 196 Q210 180 200 158Z" fill="#F7C66A"/>
+</svg>
